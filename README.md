@@ -58,25 +58,31 @@ Below is a schematic of the data processing pipeline:
 +------------------+       +------------------+       +------------------+
                                                              |
                                                              v
-                                                   +------------------+
-                                                   | Graph Construction|
-                                                   | build_graph_from_ |
-                                                   | labels_caueeg.m  |
-                                                   +------------------+
-                                                             |
-                                                             v
-                                                   +------------------+
-                                                   | Feature Extraction|
-                                                   | compute_mvMDEG_  |
-                                                   | windows.m        |
-                                                   +------------------+
-                                                             |
-                                                             v
-                                                   +------------------+
-                                                   | Statistical &    |
-                                                   | Visualization    |
-                                                   | plot_mvMDEG_stats|
-                                                   +------------------+
+                                                      +------------------+
+                                                      | Pre-Processing   |
+                                                      | (ASR + ICA)      |
+                                                      +------------------+
+                                                                |
+                                                                v
+                                                      +------------------+
+                                                      | Graph Construction|
+                                                      | build_graph_from_ |
+                                                      | labels_caueeg.m  |
+                                                      +------------------+
+                                                                |
+                                                                v
+                                                      +------------------+
+                                                      | Feature Extraction|
+                                                      | compute_mvMDEG_  |
+                                                      | windows.m        |
+                                                      +------------------+
+                                                                |
+                                                                v
+                                                      +------------------+
+                                                      | Statistical &    |
+                                                      | Visualization    |
+                                                      | plot_mvMDEG_stats|
+                                                      +------------------+
 
 ```
 
